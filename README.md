@@ -1,6 +1,17 @@
 # tima-isdb-pos
 
-A simple repository for tima isdb files (pos)
+In silico spectral library (ISDB) in positive ion mode for
+[tima](https://github.com/taxonomicallyinformedannotation/tima), prepared from
+<https://doi.org/10.5281/zenodo.5607185>. The negative mode library is in
+[tima-isdb-neg](https://github.com/taxonomicallyinformedannotation/tima-isdb-neg).
 
-The actual `.rds` objects correspond to <https://doi.org/10.5281/zenodo.5607185>.
-This is not optimal but allows more than 1 hour gain on first build.
+`tima` downloads `wikidata_5607185_pos.rds` from the `main` branch, so the file
+must keep its name. Using the prepared file saves more than one hour on a first
+build.
+
+The file (1.1 GB) is stored with Git LFS. To get it from a clone:
+
+```sh
+git lfs install
+git lfs pull
+```
